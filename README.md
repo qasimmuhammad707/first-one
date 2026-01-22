@@ -1,3 +1,4 @@
 # first-one
 this is my first repository
-author choi qasim
+author choi qasim 
+heloo dosto
